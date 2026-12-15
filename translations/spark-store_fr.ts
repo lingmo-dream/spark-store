@@ -27,7 +27,7 @@
         <location filename="../src/pages/appintopage.ui" line="459"/>
         <location filename="../src/pages/appintopage.ui" line="462"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Capable to deepin 23&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Capable de la deepin 20&lt;/p&gt;&lt;/body&gt;&lt;/html&gt; {23&lt;?}</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Compatible avec deepin 23&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="689"/>
@@ -109,37 +109,37 @@
         <location filename="../src/pages/appintopage.ui" line="484"/>
         <location filename="../src/pages/appintopage.ui" line="487"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Capable to Debian Stable&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Compatible avec Debian Stable&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="509"/>
         <location filename="../src/pages/appintopage.ui" line="512"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This app can only be installed natively&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cette application ne peut être installée que nativement&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="534"/>
         <location filename="../src/pages/appintopage.ui" line="537"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This app will be installed to debian12 ACE&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cette application sera installée dans ACE de Debian 12&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="559"/>
         <location filename="../src/pages/appintopage.ui" line="562"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This app will be installed to debian13 ACE&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cette application sera installée dans ACE de Debian 13&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="584"/>
         <location filename="../src/pages/appintopage.ui" line="587"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This app will be installed to debian SID ACE&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cette application sera installée dans ACE de Debian SID&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="609"/>
         <location filename="../src/pages/appintopage.ui" line="612"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This app will be installed to deepin23 ACE&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cette application sera installée dans ACE de deepin 23&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="1379"/>
@@ -193,7 +193,7 @@
         <location filename="../src/pages/appintopage.cpp" line="393"/>
         <location filename="../src/pages/appintopage.cpp" line="569"/>
         <source>Launch</source>
-        <translation type="unfinished"></translation>
+        <translation>Lancer</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.cpp" line="204"/>
@@ -223,27 +223,27 @@
     <message>
         <location filename="../src/pages/appintopage.cpp" line="525"/>
         <source>The current application does not support or tested on deepin, there may be problems</source>
-        <translation type="unfinished"></translation>
+        <translation>L&apos;application actuelle n&apos;est pas compatible avec deepin ou n&apos;a pas été testée sur deepin ; des problèmes peuvent survenir</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.cpp" line="529"/>
         <source>The current application does not support or tested on UOS, there may be problems</source>
-        <translation type="unfinished"></translation>
+        <translation>L&apos;application actuelle n&apos;est pas compatible avec UOS ou n&apos;a pas été testée sur UOS ; des problèmes peuvent survenir</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.cpp" line="533"/>
         <source>The current application does not support or tested on Ubuntu, there may be problems</source>
-        <translation type="unfinished"></translation>
+        <translation>L&apos;application actuelle n&apos;est pas compatible avec Ubuntu ou n&apos;a pas été testée sur Ubuntu ; des problèmes peuvent survenir</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.cpp" line="537"/>
         <source>The current application does not support or tested on Debian, there may be problems</source>
-        <translation type="unfinished"></translation>
+        <translation>L&apos;application actuelle n&apos;est pas compatible avec Debian ou n&apos;a pas été testée sur Debian ; des problèmes peuvent survenir</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.cpp" line="541"/>
         <source>The current application does not support or tested on current platform, there may be problems</source>
-        <translation type="unfinished"></translation>
+        <translation>L&apos;application actuelle n&apos;est pas compatible avec la plateforme actuelle ou n&apos;y a pas été testée ; des problèmes peuvent survenir</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.cpp" line="640"/>
@@ -272,7 +272,7 @@
     <message>
         <location filename="../src/pages/applistpage.ui" line="60"/>
         <source>about:blank</source>
-        <translation>Re: vide</translation>
+        <translation>about:blank</translation>
     </message>
 </context>
 <context>
@@ -518,7 +518,7 @@
     <message>
         <location filename="../src/mainwindow-dtk.cpp" line="179"/>
         <source>Search or enter spk://</source>
-        <translation>Rechercher ou entrer SPK /</translation>
+        <translation>Rechercher ou saisir spk://</translation>
     </message>
 </context>
 <context>
@@ -533,7 +533,7 @@
     <message>
         <location filename="../src/application.cpp" line="40"/>
         <source>&lt;span style=&apos; font-size:10pt;font-weight:60;&apos;&gt;An appstore powered by community&lt;/span&gt;&lt;br/&gt;&lt;span style=&apos; font-size:10pt;font-weight:60;&apos;&gt;Sparky is our mascot, designed by &lt;a href=&apos;https://tai3.cn/&apos;&gt;Tyson Tan&lt;/a&gt;&lt;/span&gt;&lt;br/&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;span style=&apos; font-size:10pt;font-weight:60;&apos;&gt;Une boutique d&apos;applications soutenue par la communauté&lt;/span&gt;&lt;br/&gt;&lt;span style=&apos; font-size:10pt;font-weight:60;&apos;&gt;Sparky est notre mascotte, conçue par &lt;a href=&apos;https://tai3.cn/&apos;&gt;Tyson Tan&lt;/a&gt;&lt;/span&gt;&lt;br/&gt;</translation>
     </message>
     <message>
         <location filename="../src/application.cpp" line="160"/>
@@ -611,7 +611,7 @@
     <message>
         <location filename="../src/pages/settingspage.ui" line="277"/>
         <source>Since the dictionary is at /tmp,It would be cleaned automatically when  system reboot.</source>
-        <translation>Comme le dictionnaire se trouve dans / tmp, il est nettoyé automatiquement lorsque le système redémarre.</translation>
+        <translation>Comme le dictionnaire se trouve dans /tmp, il est nettoyé automatiquement lorsque le système redémarre.</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.ui" line="284"/>
@@ -621,7 +621,7 @@
     <message>
         <location filename="../src/pages/settingspage.ui" line="291"/>
         <source>Location：/tmp/spark-store</source>
-        <translation>Emplacement: / tmp / Spark stockage</translation>
+        <translation>Emplacement : /tmp/spark-store</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.ui" line="311"/>
@@ -641,32 +641,32 @@
     <message>
         <location filename="../src/pages/settingspage.ui" line="353"/>
         <source>Log</source>
-        <translation type="unfinished"></translation>
+        <translation>Journaux</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.ui" line="363"/>
         <source>Export Logs:/tmp/spark-store</source>
-        <translation type="unfinished"></translation>
+        <translation>Exporter les journaux:/tmp/spark-store</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.ui" line="370"/>
         <source>Export</source>
-        <translation type="unfinished"></translation>
+        <translation>Exporter</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.ui" line="404"/>
         <source>Disable Safe Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Désactiver le mode sécurisé</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.ui" line="414"/>
         <source>Disable the webEngine sandbox feature.</source>
-        <translation type="unfinished"></translation>
+        <translation>Désactiver la fonctionnalité de sandbox de webEngine.</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.ui" line="421"/>
         <source>Disable</source>
-        <translation type="unfinished"></translation>
+        <translation>Désactiver</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.ui" line="455"/>
@@ -676,7 +676,7 @@
     <message>
         <location filename="../src/pages/settingspage.ui" line="462"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Our services and software are free for individuals and non-profit organizations to use, communicate and learn, but you must comply with local laws and regulations in the process of use, otherwise any problems have nothing to do with us. &lt;/p&gt;&lt;p&gt;We don&apos;t make a profit from the Community version store, we rely on donations from the community for most of our operating expenses, and we appreciate that this allows us to spend less energy worrying about money. However, in order to better provide continuous service, Spark is only free for individual users to open the service warehouse, if you or your organization needs to provide commercial services or your organization is a for-profit organization, please contact us to obtain commercial authorization. &lt;/p&gt;&lt;p&gt;When using the Software, users or organizations are strictly forbidden to engage in any form of malicious behavior, including but not limited to malicious attacks, abuse, destruction, bulk crawling of the software warehouse, etc. The definition of malicious behavior is judged by the Spark community, and violators will be held legally responsible. Spark Community reserves the right to distribute the software packages it produces. &lt;/p&gt;&lt;p&gt;Any person or organization is prohibited from using the Spark Community software package for commercial purposes or redistributing it without the express authorization of the Spark Community. This clause is intended to ensure the spirit of open source while safeguarding the intellectual property rights of the Spark community. In addition to the above, if you use the Spark Store main program or part of its code, you are subject to all other terms and requirements of the GPL v3.&lt;/p&gt;&lt;p&gt;If any part of the store infringes your rights, please tell us &lt;a href=&quot;mailto:jifengshenmo@outlook.com&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0082fa;&quot;&gt;jifengshenmo@outlook.com&lt;/span&gt;&lt;/a&gt; we will remove the infringing content as soon as possible. &lt;/p&gt;&lt;p&gt;If you&apos;d like to get involved with us too, whether you&apos;re involved in development, design, pitching or submitting work, we welcome you to join us. &lt;/p&gt;&lt;p&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;br/&gt;&lt;/span&gt;Our contact method can be found at &lt;a href=&quot;https://blog.shenmo.tech/post/%E6%95%85%E9%9A%9C%E5%85%AC%E5%91%8A/&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0082fa;&quot;&gt;Here&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Nos services et logiciels sont gratuits pour les particuliers et les organisations à but non lucratif afin qu&apos;ils puissent les utiliser, communiquer et apprendre. Toutefois, vous devez respecter les lois et réglementations locales pendant leur utilisation ; dans le cas contraire, tout problème qui en résultera ne nous incombera pas. &lt;/p&gt;&lt;p&gt;Nous ne réalisons aucun bénéfice grâce à la boutique de la version communautaire et nous comptons sur les dons de la communauté pour couvrir la majeure partie de nos frais de fonctionnement. Nous apprécions que cela nous permette de consacrer moins d&apos;énergie aux préoccupations financières. Toutefois, afin de mieux assurer un service continu, Spark ne permet l&apos;accès gratuit au dépôt de services qu&apos;aux utilisateurs individuels. Si vous ou votre organisation devez fournir des services commerciaux, ou si votre organisation est à but lucratif, veuillez nous contacter pour obtenir une autorisation commerciale. &lt;/p&gt;&lt;p&gt;Lors de l&apos;utilisation du logiciel, il est strictement interdit aux utilisateurs et aux organisations d&apos;adopter tout comportement malveillant, y compris, sans s&apos;y limiter, des attaques malveillantes, des abus, des destructions ou l&apos;extraction massive du dépôt de logiciels. La communauté Spark détermine ce qui constitue un comportement malveillant et les contrevenants engageront leur responsabilité juridique. La communauté Spark se réserve le droit de distribuer les paquets logiciels qu&apos;elle produit. &lt;/p&gt;&lt;p&gt;Il est interdit à toute personne ou organisation d&apos;utiliser les paquets logiciels de la communauté Spark à des fins commerciales ou de les redistribuer sans l&apos;autorisation expresse de ladite communauté. Cette clause vise à préserver l&apos;esprit de l&apos;open source tout en protégeant les droits de propriété intellectuelle de la communauté Spark. En outre, si vous utilisez le programme principal de Spark Store ou une partie de son code, vous êtes soumis à toutes les autres conditions et exigences de la GPL v3.&lt;/p&gt;&lt;p&gt;Si une partie de la boutique porte atteinte à vos droits, veuillez nous en informer à l&apos;adresse &lt;a href=&quot;mailto:jifengshenmo@outlook.com&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0082fa;&quot;&gt;jifengshenmo@outlook.com&lt;/span&gt;&lt;/a&gt; ; nous supprimerons le contenu litigieux dès que possible. &lt;/p&gt;&lt;p&gt;Si vous souhaitez également participer avec nous, que ce soit au développement, à la conception, à la promotion ou à la soumission de travaux, nous vous invitons à nous rejoindre. &lt;/p&gt;&lt;p&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;br/&gt;&lt;/span&gt;Nos coordonnées sont disponibles &lt;a href=&quot;https://blog.shenmo.tech/post/%E6%95%85%E9%9A%9C%E5%85%AC%E5%91%8A/&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0082fa;&quot;&gt;ici&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.cpp" line="224"/>
@@ -696,17 +696,17 @@
     <message>
         <location filename="../src/pages/settingspage.cpp" line="295"/>
         <source>Logs exported successfully to: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Journaux exportés avec succès vers : %1</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.cpp" line="298"/>
         <source>Failed to export logs</source>
-        <translation type="unfinished"></translation>
+        <translation>Échec de l&apos;exportation des journaux</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.cpp" line="303"/>
         <source>Export Logs</source>
-        <translation type="unfinished"></translation>
+        <translation>Exporter les journaux</translation>
     </message>
 </context>
 <context>

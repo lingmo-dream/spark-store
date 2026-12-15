@@ -6,7 +6,7 @@
     <message>
         <location filename="../src/pages/appintopage.ui" line="14"/>
         <source>Form</source>
-        <translation></translation>
+        <translation>Form</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="289"/>
@@ -16,7 +16,7 @@
     <message>
         <location filename="../src/pages/appintopage.ui" line="345"/>
         <source>0</source>
-        <translation></translation>
+        <translation>0</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="355"/>
@@ -27,7 +27,7 @@
         <location filename="../src/pages/appintopage.ui" line="459"/>
         <location filename="../src/pages/appintopage.ui" line="462"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Capable to deepin 23&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;支持deepin 20&lt;/p&gt;&lt;/body&gt;&lt;/html&gt; {23&lt;?}</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;支援 deepin 23&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="689"/>
@@ -45,7 +45,7 @@
         <location filename="../src/pages/appintopage.ui" line="739"/>
         <location filename="../src/pages/appintopage.ui" line="742"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A deepin-wine2 app. Spark Store will automatically configure the wine kit for you.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>这是一款 deepin-wine2 应用。星火商店会为你自动配置wine环境</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;這是一款 deepin-wine2 應用程式。星火應用商店會自動為您設定 Wine 環境。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="714"/>
@@ -98,43 +98,43 @@
         <location filename="../src/pages/appintopage.ui" line="764"/>
         <location filename="../src/pages/appintopage.ui" line="767"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A Wine app.Spark Store will automatically configure the wine kit for you&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>这是一款 Wine 应用。星火商店会为你自动配置wine环境</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;這是一款 Wine 應用程式。星火應用商店會自動為您設定 Wine 環境。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="484"/>
         <location filename="../src/pages/appintopage.ui" line="487"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Capable to Debian Stable&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;支援 Debian Stable&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="509"/>
         <location filename="../src/pages/appintopage.ui" line="512"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This app can only be installed natively&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;此應用程式僅能原生安裝&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="534"/>
         <location filename="../src/pages/appintopage.ui" line="537"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This app will be installed to debian12 ACE&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;此應用程式將安裝到 Debian 12 ACE 中&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="559"/>
         <location filename="../src/pages/appintopage.ui" line="562"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This app will be installed to debian13 ACE&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;此應用程式將安裝到 Debian 13 ACE 中&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="584"/>
         <location filename="../src/pages/appintopage.ui" line="587"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This app will be installed to debian SID ACE&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;此應用程式將安裝到 Debian SID ACE 中&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="609"/>
         <location filename="../src/pages/appintopage.ui" line="612"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This app will be installed to deepin23 ACE&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;此應用程式將安裝到 deepin 23 ACE 中&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.ui" line="985"/>
@@ -193,7 +193,7 @@
         <location filename="../src/pages/appintopage.cpp" line="393"/>
         <location filename="../src/pages/appintopage.cpp" line="569"/>
         <source>Launch</source>
-        <translation type="unfinished"></translation>
+        <translation>啟動應用程式</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.cpp" line="204"/>
@@ -218,32 +218,32 @@
         <location filename="../src/pages/appintopage.cpp" line="537"/>
         <location filename="../src/pages/appintopage.cpp" line="541"/>
         <source>Warning</source>
-        <translation></translation>
+        <translation>警告</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.cpp" line="525"/>
         <source>The current application does not support or tested on deepin, there may be problems</source>
-        <translation type="unfinished"></translation>
+        <translation>目前應用程式不支援或尚未在 deepin 上測試，安裝後可能會出現問題</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.cpp" line="529"/>
         <source>The current application does not support or tested on UOS, there may be problems</source>
-        <translation type="unfinished"></translation>
+        <translation>目前應用程式不支援或尚未在 UOS 上測試，安裝後可能會出現問題</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.cpp" line="533"/>
         <source>The current application does not support or tested on Ubuntu, there may be problems</source>
-        <translation type="unfinished"></translation>
+        <translation>目前應用程式不支援或尚未在 Ubuntu 上測試，安裝後可能會出現問題</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.cpp" line="537"/>
         <source>The current application does not support or tested on Debian, there may be problems</source>
-        <translation type="unfinished"></translation>
+        <translation>目前應用程式不支援或尚未在 Debian 上測試，安裝後可能會出現問題</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.cpp" line="541"/>
         <source>The current application does not support or tested on current platform, there may be problems</source>
-        <translation type="unfinished"></translation>
+        <translation>目前應用程式不支援或尚未在目前平台上測試，可能會出現問題</translation>
     </message>
     <message>
         <location filename="../src/pages/appintopage.cpp" line="640"/>
@@ -267,12 +267,12 @@
     <message>
         <location filename="../src/pages/applistpage.ui" line="14"/>
         <source>Form</source>
-        <translation></translation>
+        <translation>Form</translation>
     </message>
     <message>
         <location filename="../src/pages/applistpage.ui" line="60"/>
         <source>about:blank</source>
-        <translation></translation>
+        <translation>about:blank</translation>
     </message>
 </context>
 <context>
@@ -301,17 +301,17 @@
     <message>
         <location filename="../src/widgets/common/downloaditem.ui" line="32"/>
         <source>Form</source>
-        <translation></translation>
+        <translation>Form</translation>
     </message>
     <message>
         <location filename="../src/widgets/common/downloaditem.ui" line="74"/>
         <source>icon</source>
-        <translation></translation>
+        <translation>icon</translation>
     </message>
     <message>
         <location filename="../src/widgets/common/downloaditem.ui" line="134"/>
         <source>TextLabel</source>
-        <translation></translation>
+        <translation>TextLabel</translation>
     </message>
     <message>
         <location filename="../src/widgets/common/downloaditem.ui" line="121"/>
@@ -399,7 +399,7 @@
     <message>
         <location filename="../src/widgets/downloadlistwidget.ui" line="14"/>
         <source>Form</source>
-        <translation></translation>
+        <translation>Form</translation>
     </message>
     <message>
         <location filename="../src/widgets/downloadlistwidget.ui" line="41"/>
@@ -417,7 +417,7 @@
     <message>
         <location filename="../src/mainwindow-dtk.ui" line="14"/>
         <source>MainWindow</source>
-        <translation></translation>
+        <translation>MainWindow</translation>
     </message>
     <message>
         <location filename="../src/mainwindow-dtk.ui" line="116"/>
@@ -518,7 +518,7 @@
     <message>
         <location filename="../src/mainwindow-dtk.cpp" line="179"/>
         <source>Search or enter spk://</source>
-        <translation>搜索或打开链接</translation>
+        <translation>搜尋或輸入 spk://</translation>
     </message>
 </context>
 <context>
@@ -533,7 +533,7 @@
     <message>
         <location filename="../src/application.cpp" line="40"/>
         <source>&lt;span style=&apos; font-size:10pt;font-weight:60;&apos;&gt;An appstore powered by community&lt;/span&gt;&lt;br/&gt;&lt;span style=&apos; font-size:10pt;font-weight:60;&apos;&gt;Sparky is our mascot, designed by &lt;a href=&apos;https://tai3.cn/&apos;&gt;Tyson Tan&lt;/a&gt;&lt;/span&gt;&lt;br/&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;span style=&apos; font-size:10pt;font-weight:60;&apos;&gt;由社群驅動的應用程式商店&lt;/span&gt;&lt;br/&gt;&lt;span style=&apos; font-size:10pt;font-weight:60;&apos;&gt;Sparky 是我們的吉祥物，由 &lt;a href=&apos;https://tai3.cn/&apos;&gt;Tyson Tan&lt;/a&gt; 設計&lt;/span&gt;&lt;br/&gt;</translation>
     </message>
     <message>
         <location filename="../src/application.cpp" line="160"/>
@@ -556,7 +556,7 @@
     <message>
         <location filename="../src/pages/settingspage.ui" line="14"/>
         <source>Form</source>
-        <translation></translation>
+        <translation>Form</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.ui" line="91"/>
@@ -581,7 +581,7 @@
     <message>
         <location filename="../src/pages/settingspage.ui" line="185"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Check update for Spark Store. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>检查星火应用商店更新</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;檢查星火應用商店更新 &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.ui" line="202"/>
@@ -616,7 +616,7 @@
     <message>
         <location filename="../src/pages/settingspage.ui" line="284"/>
         <source>0B</source>
-        <translation></translation>
+        <translation>0B</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.ui" line="291"/>
@@ -641,32 +641,32 @@
     <message>
         <location filename="../src/pages/settingspage.ui" line="353"/>
         <source>Log</source>
-        <translation type="unfinished"></translation>
+        <translation>日誌</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.ui" line="363"/>
         <source>Export Logs:/tmp/spark-store</source>
-        <translation type="unfinished"></translation>
+        <translation>匯出日誌：/tmp/spark-store</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.ui" line="370"/>
         <source>Export</source>
-        <translation type="unfinished"></translation>
+        <translation>匯出</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.ui" line="404"/>
         <source>Disable Safe Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>停用安全模式</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.ui" line="414"/>
         <source>Disable the webEngine sandbox feature.</source>
-        <translation type="unfinished"></translation>
+        <translation>停用 webEngine 沙箱功能。</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.ui" line="421"/>
         <source>Disable</source>
-        <translation type="unfinished"></translation>
+        <translation>停用</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.ui" line="455"/>
@@ -676,7 +676,7 @@
     <message>
         <location filename="../src/pages/settingspage.ui" line="462"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Our services and software are free for individuals and non-profit organizations to use, communicate and learn, but you must comply with local laws and regulations in the process of use, otherwise any problems have nothing to do with us. &lt;/p&gt;&lt;p&gt;We don&apos;t make a profit from the Community version store, we rely on donations from the community for most of our operating expenses, and we appreciate that this allows us to spend less energy worrying about money. However, in order to better provide continuous service, Spark is only free for individual users to open the service warehouse, if you or your organization needs to provide commercial services or your organization is a for-profit organization, please contact us to obtain commercial authorization. &lt;/p&gt;&lt;p&gt;When using the Software, users or organizations are strictly forbidden to engage in any form of malicious behavior, including but not limited to malicious attacks, abuse, destruction, bulk crawling of the software warehouse, etc. The definition of malicious behavior is judged by the Spark community, and violators will be held legally responsible. Spark Community reserves the right to distribute the software packages it produces. &lt;/p&gt;&lt;p&gt;Any person or organization is prohibited from using the Spark Community software package for commercial purposes or redistributing it without the express authorization of the Spark Community. This clause is intended to ensure the spirit of open source while safeguarding the intellectual property rights of the Spark community. In addition to the above, if you use the Spark Store main program or part of its code, you are subject to all other terms and requirements of the GPL v3.&lt;/p&gt;&lt;p&gt;If any part of the store infringes your rights, please tell us &lt;a href=&quot;mailto:jifengshenmo@outlook.com&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0082fa;&quot;&gt;jifengshenmo@outlook.com&lt;/span&gt;&lt;/a&gt; we will remove the infringing content as soon as possible. &lt;/p&gt;&lt;p&gt;If you&apos;d like to get involved with us too, whether you&apos;re involved in development, design, pitching or submitting work, we welcome you to join us. &lt;/p&gt;&lt;p&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;br/&gt;&lt;/span&gt;Our contact method can be found at &lt;a href=&quot;https://blog.shenmo.tech/post/%E6%95%85%E9%9A%9C%E5%85%AC%E5%91%8A/&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0082fa;&quot;&gt;Here&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;我们的服务和软件免费供个人和非营利组织使用、交流和学习，但您在使用过程中必须遵守当地的法律法规，否则出现的任何问题与我们无关。&lt;/p&gt;&lt;p&gt;我们不从社区版本商店中获利，我们的大部分运营费用依靠社区的捐赠，我们很感激这让我们可以花更少的精力担心钱。但是，为了更好地提供持续的服务，Spark只对个人用户免费开放服务仓库，如果您或您的组织需要提供商业服务或者您的组织是营利性组织，请联系我们获取商业授权。&lt;/p&gt;&lt;p&gt;严禁用户或组织在使用本软件时从事任何形式的恶意行为，包括但不限于恶意攻击、滥用、破坏、批量抓取软件仓库等。恶意行为的定义由Spark社区判断，违规者将承担法律责任。Spark Community保留发布其生成的软件包的权利。&lt;/p&gt;&lt;p&gt;未经Spark Community明确授权，禁止任何个人或组织将Spark Community软件包用于商业目的或重新分发。该条款旨在确保开源精神，同时保护Spark社区的知识产权。除此之外，如果您使用Spark Store主程序或其部分代码，则必须遵守GPL v3的所有其他条款和要求。&lt;span style=&quot; font - family:宋体;&quot; &lt;span style=&quot; font - family:宋体;color:#0082fa;&quot;&gt;jifengshenmo@outlook.com&lt;/span&gt;&lt;/a&gt;我们会尽快删除侵权内容。&lt;/p&gt;&lt;p&gt;如果你也想加入我们，无论你是参与开发、设计、推销还是提交作品，我们都欢迎你加入我们。&lt;br/&gt;&lt;/span&gt;我们的联系方法可以在&lt;a href=&quot;https://blog.shenmo.tech/post/%E6%95%85%E9%9A%9C%E5%85%AC%E5%91%8A/&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0082fa;&quot;&gt;找到&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;我們的服務與軟體免費供個人及非營利組織使用、交流與學習，但您在使用過程中必須遵守當地法律法規，否則由此產生的任何問題均與我們無關。 &lt;/p&gt;&lt;p&gt;我們不從社群版商店獲利，大部分營運費用依靠社群捐贈，也很感謝這讓我們能少花精力為資金擔憂。然而，為了更好地提供持續服務，Spark 僅向個人使用者免費開放服務倉庫；若您或您的組織需要提供商業服務，或您的組織屬於營利組織，請聯絡我們取得商業授權。 &lt;/p&gt;&lt;p&gt;使用本軟體時，嚴禁使用者或組織從事任何形式的惡意行為，包括但不限於惡意攻擊、濫用、破壞、批次擷取軟體倉庫等。惡意行為由 Spark 社群界定，違規者將承擔法律責任。Spark 社群保留散布其製作的軟體套件之權利。 &lt;/p&gt;&lt;p&gt;未經 Spark 社群明確授權，任何個人或組織均不得將 Spark 社群軟體套件用於商業目的或重新散布。本條款旨在維護開放原始碼精神，同時保護 Spark 社群的智慧財產權。除上述條款外，若您使用 Spark Store 主程式或其部分程式碼，亦須遵守 GPL v3 的所有其他條款與要求。&lt;/p&gt;&lt;p&gt;若商店任何部分侵犯您的權利，請透過 &lt;a href=&quot;mailto:jifengshenmo@outlook.com&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0082fa;&quot;&gt;jifengshenmo@outlook.com&lt;/span&gt;&lt;/a&gt; 告知我們，我們會儘快移除侵權內容。 &lt;/p&gt;&lt;p&gt;若您也想參與我們，無論參與開發、設計、推廣或提交作品，我們都歡迎您加入。 &lt;/p&gt;&lt;p&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;br/&gt;&lt;/span&gt;我們的聯絡方式可於 &lt;a href=&quot;https://blog.shenmo.tech/post/%E6%95%85%E9%9A%9C%E5%85%AC%E5%91%8A/&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0082fa;&quot;&gt;此處&lt;/span&gt;&lt;/a&gt; 查看&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.cpp" line="224"/>
@@ -696,17 +696,17 @@
     <message>
         <location filename="../src/pages/settingspage.cpp" line="295"/>
         <source>Logs exported successfully to: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>日誌已成功匯出至：%1</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.cpp" line="298"/>
         <source>Failed to export logs</source>
-        <translation type="unfinished"></translation>
+        <translation>匯出日誌失敗</translation>
     </message>
     <message>
         <location filename="../src/pages/settingspage.cpp" line="303"/>
         <source>Export Logs</source>
-        <translation type="unfinished"></translation>
+        <translation>匯出日誌</translation>
     </message>
 </context>
 <context>

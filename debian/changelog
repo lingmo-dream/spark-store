@@ -1,3 +1,10 @@
+spark-store (4.8.4-1) UNRELEASED; urgency=medium
+
+  * 补全西班牙语、法语、简体中文和繁体中文翻译
+  * 修复翻译中的 deepin 23 标识及 HTML、链接和占位符
+
+ -- momen <vmomenv@gmail.com>  Wed, 16 Dec 2026 02:12:52 +0800
+
 spark-store (4.8.3-1) UNRELEASED; urgency=medium
 
   * 更新软件主图标
